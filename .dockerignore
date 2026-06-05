@@ -1,0 +1,7 @@
+.git
+.gitignore
+.vscode
+taxicore
+bin
+coverage.out
+*.log
